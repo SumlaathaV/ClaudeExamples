@@ -1,7 +1,5 @@
 package com.calude.examples.Test;
 
-import java.io.IO;
-
 import com.anthropic.client.AnthropicClient;
 import com.anthropic.client.okhttp.AnthropicOkHttpClient;
 import com.anthropic.models.messages.Message;
@@ -20,7 +18,7 @@ public class ApiKeyCall {
 				.model(Model.CLAUDE_HAIKU_4_5)
 				.build();
 		Message message = client.messages().create(params);
-		IO.print(message.content());
+		System.out.print(message.content());
 	}
 
 }
